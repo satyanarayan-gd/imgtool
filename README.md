@@ -20,7 +20,7 @@ It reads and writes 24-bit BMP images and applies common filters.
 sudo apt install build-essential
 make            # builds ./imgtool
 make test       # runs the unit tests
-./scripts/demo.sh
+bash scripts/demo.sh
 ```
 
 ## Usage
